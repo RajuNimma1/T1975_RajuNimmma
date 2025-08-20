@@ -1,0 +1,10 @@
+AlertRules.OverheatingTriggers 2 0.00344675
+AlertRules.LowFuelTriggers 2 0.00405285
+FleetAverages.AverageSpeed 2 0.00376185
+Boundary.TemperatureNotOver 2 0.00398925
+Boundary.FuelNotLow 2 0.0034014
+EmptyDataset.EmptyFleetGuard 1 0.0087282
+EmptyDataset.EmptyCsvFileExistsButNoData 2 0.00420165
+vehicle_tests_all 2 0.0042473
+EmptyDataset.EmptyFleetThrowsOnAverages 1 0.0083993
+---

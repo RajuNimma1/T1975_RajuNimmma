@@ -1,0 +1,239 @@
+Start testing: Aug 20 15:56 India Standard Time
+----------------------------------------------------------
+1/8 Testing: AlertRules.OverheatingTriggers
+1/8 Test: AlertRules.OverheatingTriggers
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=AlertRules.OverheatingTriggers" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"AlertRules.OverheatingTriggers" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = AlertRules.OverheatingTriggers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AlertRules
+[ RUN      ] AlertRules.OverheatingTriggers
+[       OK ] AlertRules.OverheatingTriggers (0 ms)
+[----------] 1 test from AlertRules (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AlertRules.OverheatingTriggers" end time: Aug 20 15:56 India Standard Time
+"AlertRules.OverheatingTriggers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: AlertRules.LowFuelTriggers
+2/8 Test: AlertRules.LowFuelTriggers
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=AlertRules.LowFuelTriggers" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"AlertRules.LowFuelTriggers" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = AlertRules.LowFuelTriggers
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AlertRules
+[ RUN      ] AlertRules.LowFuelTriggers
+[       OK ] AlertRules.LowFuelTriggers (0 ms)
+[----------] 1 test from AlertRules (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AlertRules.LowFuelTriggers" end time: Aug 20 15:56 India Standard Time
+"AlertRules.LowFuelTriggers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: FleetAverages.AverageSpeed
+3/8 Test: FleetAverages.AverageSpeed
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=FleetAverages.AverageSpeed" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"FleetAverages.AverageSpeed" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = FleetAverages.AverageSpeed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FleetAverages
+[ RUN      ] FleetAverages.AverageSpeed
+[       OK ] FleetAverages.AverageSpeed (0 ms)
+[----------] 1 test from FleetAverages (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FleetAverages.AverageSpeed" end time: Aug 20 15:56 India Standard Time
+"FleetAverages.AverageSpeed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: Boundary.TemperatureNotOver
+4/8 Test: Boundary.TemperatureNotOver
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=Boundary.TemperatureNotOver" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"Boundary.TemperatureNotOver" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Boundary.TemperatureNotOver
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Boundary
+[ RUN      ] Boundary.TemperatureNotOver
+[       OK ] Boundary.TemperatureNotOver (0 ms)
+[----------] 1 test from Boundary (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Boundary.TemperatureNotOver" end time: Aug 20 15:56 India Standard Time
+"Boundary.TemperatureNotOver" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: Boundary.FuelNotLow
+5/8 Test: Boundary.FuelNotLow
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=Boundary.FuelNotLow" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"Boundary.FuelNotLow" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Boundary.FuelNotLow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Boundary
+[ RUN      ] Boundary.FuelNotLow
+[       OK ] Boundary.FuelNotLow (0 ms)
+[----------] 1 test from Boundary (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Boundary.FuelNotLow" end time: Aug 20 15:56 India Standard Time
+"Boundary.FuelNotLow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: EmptyDataset.EmptyFleetThrowsOnAverages
+6/8 Test: EmptyDataset.EmptyFleetThrowsOnAverages
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=EmptyDataset.EmptyFleetThrowsOnAverages" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"EmptyDataset.EmptyFleetThrowsOnAverages" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = EmptyDataset.EmptyFleetThrowsOnAverages
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EmptyDataset
+[ RUN      ] EmptyDataset.EmptyFleetThrowsOnAverages
+[       OK ] EmptyDataset.EmptyFleetThrowsOnAverages (0 ms)
+[----------] 1 test from EmptyDataset (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"EmptyDataset.EmptyFleetThrowsOnAverages" end time: Aug 20 15:56 India Standard Time
+"EmptyDataset.EmptyFleetThrowsOnAverages" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: EmptyDataset.EmptyCsvFileExistsButNoData
+7/8 Test: EmptyDataset.EmptyCsvFileExistsButNoData
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_filter=EmptyDataset.EmptyCsvFileExistsButNoData" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"EmptyDataset.EmptyCsvFileExistsButNoData" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = EmptyDataset.EmptyCsvFileExistsButNoData
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EmptyDataset
+[ RUN      ] EmptyDataset.EmptyCsvFileExistsButNoData
+[       OK ] EmptyDataset.EmptyCsvFileExistsButNoData (0 ms)
+[----------] 1 test from EmptyDataset (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"EmptyDataset.EmptyCsvFileExistsButNoData" end time: Aug 20 15:56 India Standard Time
+"EmptyDataset.EmptyCsvFileExistsButNoData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: vehicle_tests_all
+8/8 Test: vehicle_tests_all
+Command: "C:/Users/Raju/Desktop/Vehicle/build/tests/Release/vehicle_tests.exe" "--gtest_color=yes"
+Directory: C:/Users/Raju/Desktop/Vehicle/build/tests
+"vehicle_tests_all" start time: Aug 20 15:56 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Raju\Desktop\Vehicle\build\_deps\googletest-src\googletest\src\gtest_main.cc
+[==========] Running 7 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from AlertRules
+[ RUN      ] AlertRules.OverheatingTriggers
+[       OK ] AlertRules.OverheatingTriggers (0 ms)
+[ RUN      ] AlertRules.LowFuelTriggers
+[       OK ] AlertRules.LowFuelTriggers (0 ms)
+[----------] 2 tests from AlertRules (0 ms total)
+
+[----------] 1 test from FleetAverages
+[ RUN      ] FleetAverages.AverageSpeed
+[       OK ] FleetAverages.AverageSpeed (0 ms)
+[----------] 1 test from FleetAverages (0 ms total)
+
+[----------] 2 tests from Boundary
+[ RUN      ] Boundary.TemperatureNotOver
+[       OK ] Boundary.TemperatureNotOver (0 ms)
+[ RUN      ] Boundary.FuelNotLow
+[       OK ] Boundary.FuelNotLow (0 ms)
+[----------] 2 tests from Boundary (0 ms total)
+
+[----------] 2 tests from EmptyDataset
+[ RUN      ] EmptyDataset.EmptyFleetThrowsOnAverages
+[       OK ] EmptyDataset.EmptyFleetThrowsOnAverages (0 ms)
+[ RUN      ] EmptyDataset.EmptyCsvFileExistsButNoData
+[       OK ] EmptyDataset.EmptyCsvFileExistsButNoData (0 ms)
+[----------] 2 tests from EmptyDataset (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 4 test suites ran. (0 ms total)
+[  PASSED  ] 7 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"vehicle_tests_all" end time: Aug 20 15:56 India Standard Time
+"vehicle_tests_all" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 20 15:56 India Standard Time

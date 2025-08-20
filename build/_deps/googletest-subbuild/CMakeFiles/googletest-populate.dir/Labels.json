@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/f5802aa1823eb7a80a2550f6ab201448/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/7f96d90052b7ba995ba0b97976ebb97e/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Raju/Desktop/Vehicle/build/_deps/googletest-subbuild/CMakeFiles/e8cef672438a8067d16d70e7596e33fe/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}
